@@ -1,0 +1,34 @@
+{
+  "name": "source-tag",
+  "version": "0.4.0",
+  "description": "Zero-touch outbound service-identity headers for Node HTTP clients.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/run-tests.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "keywords": [
+    "http",
+    "https",
+    "http2",
+    "fetch",
+    "undici",
+    "header",
+    "headers",
+    "service-identity",
+    "observability",
+    "preload"
+  ],
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "README.md"
+  ],
+  "sideEffects": true,
+  "directories": {
+    "test": "test"
+  },
+  "author": ""
+}
